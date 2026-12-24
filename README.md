@@ -1,6 +1,6 @@
 # LinSpectacles Website
 
-The official website for **LinSpectacles** — an open-source family of focused Linux inspection tools a family of focused desktop applications and an optional Suite for bringing them together.
+The official website for **LinSpectacles** — an open-source family of focused Linux inspection tools a family of focused desktop applications and an optional hub for bringing them together.
 
 **Website:** https://linspectacles.neocities.org/  
 **Organisation:** https://github.com/linspectacles/  
