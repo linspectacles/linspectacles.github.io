@@ -2,7 +2,7 @@
 
 The official website for **LinSpectacles** — an open-source family of focused Linux inspection tools.
 
-**Website:** https://linspectacles.neocities.org.io  
+**Website:** https://linspectacles.neocities.org  
 **Organisation:** https://github.com/linspectacles  
 **Publisher:** https://github.com/brunonlinespace
 
