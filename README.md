@@ -192,12 +192,12 @@ The applets remain independently useful. The Hub adds shared navigation and opti
 
 Hub modules include capabilities such as:
 
-- **Applet Organizer** — Favourites and Linux 13-System-stack Layers for applet navigation.
-- **Boot Environment** — Adds a Dashboard widget with current boot ID, kernel, command line, firmware and boot-loader context.
-- **Encyclopedia & What’s This?** — Hundreds offline Linux definitions, source records, and contextual help.
-- **Privileged Helpers** — Management and provenance of optional applet-declared helpers.
-- **System Identity** — Adds a Dashboard widget with distribution, derived system age, kernel, hostname, desktop and session.
-- **System Pulse** — Adds a Dashboard widget with live uptime, memory, thermals, I/O pressure, network throughput and battery summary.
+- **[Applet Organizer](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/applet_organizer)** — Favourites and Linux 13-System-stack Layers for applet navigation.
+- **[Boot Environment](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/boot_environment)** — Adds a Dashboard widget with current boot ID, kernel, command line, firmware and boot-loader context.
+- **[Encyclopedia & What’s This?](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/encyclopedia)** — Hundreds offline Linux definitions, source records, and contextual help.
+- **[Privileged Helpers](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/privileged_helpers)** — Management and provenance of optional applet-declared helpers.
+- **[System Identity](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/system_identity)** — Adds a Dashboard widget with distribution, derived system age, kernel, hostname, desktop and session.
+- **[System Pulse](https://github.com/linspectacles/linspectacles.github.io/tree/main/modules/system_pulse)** — Adds a Dashboard widget with live uptime, memory, thermals, I/O pressure, network throughput and battery summary.
 
 The architectural rule is simple:
 
